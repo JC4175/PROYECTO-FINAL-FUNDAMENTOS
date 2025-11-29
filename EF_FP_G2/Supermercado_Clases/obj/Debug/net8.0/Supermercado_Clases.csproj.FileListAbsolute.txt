@@ -1,0 +1,12 @@
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\bin\Debug\net8.0\Supermercado_Clases.deps.json
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\bin\Debug\net8.0\Supermercado_Clases.dll
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\bin\Debug\net8.0\Supermercado_Clases.pdb
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\Supermercado_Clases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\Supermercado_Clases.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\Supermercado_Clases.AssemblyInfo.cs
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\Supermercado_Clases.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\Supermercado_Clases.sourcelink.json
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\Supermercado_Clases.dll
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\refint\Supermercado_Clases.dll
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\Supermercado_Clases.pdb
+C:\Users\HP\Desktop\EF_FP_G2\Supermercado_Clases\obj\Debug\net8.0\ref\Supermercado_Clases.dll

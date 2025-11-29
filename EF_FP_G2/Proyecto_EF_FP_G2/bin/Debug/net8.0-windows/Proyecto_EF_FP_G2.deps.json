@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Proyecto_EF_FP_G2/1.0.0": {
+        "dependencies": {
+          "Supermercado_Clases": "1.0.0"
+        },
+        "runtime": {
+          "Proyecto_EF_FP_G2.dll": {}
+        }
+      },
+      "Supermercado_Clases/1.0.0": {
+        "runtime": {
+          "Supermercado_Clases.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Proyecto_EF_FP_G2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Supermercado_Clases/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

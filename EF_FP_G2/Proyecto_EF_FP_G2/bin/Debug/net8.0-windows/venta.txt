@@ -1,0 +1,7 @@
+Cliente: Angel SAnchez
+DNI: 78965213
+Fecha: 2025-11-29 00:47:35
+Detalles de la Venta:
+Aceite                        ,6,1,6
+Total Venta: 6
+--------------------------------------------------
