@@ -23,7 +23,12 @@ namespace Proyecto_EF_FP_G2
 
         private void btnRegistrarProductos_Click(object sender, EventArgs e)
         {
-
+            if (txtNombreP.Text.Any(char.IsDigit))
+            {
+                MessageBox.Show("No se permiten números en el apartado de nombre del producto.");
+                txtNombreP.Focus();
+                return;
+            }
             Productos G2_nuevo = new Productos();
             G2_nuevo.Codigo = int.Parse(txtCodigo.Text);
             G2_nuevo.Nombre = txtNombreP.Text;
@@ -51,7 +56,7 @@ namespace Proyecto_EF_FP_G2
             //int G2_tamCat = 20;
             //int G2_tamPrecio = 10;
             //int G2_tamStock = 10;
-
+            
             try
             {
                 using (FileStream fs = new FileStream(G2_rutaP, FileMode.Append, FileAccess.Write))

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Proyecto_EF_FP_G2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aff42b0dc99fdb4622228a92a91e01acaa82988e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+efc316003a9265cf96b6c5f68a4377df3537d80c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Proyecto_EF_FP_G2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Proyecto_EF_FP_G2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

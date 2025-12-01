@@ -36,6 +36,18 @@ namespace Proyecto_EF_FP_G2
         }
         public void Guardar()
         {
+            if (txtNombre.Text.Any(char.IsDigit))
+            {
+                MessageBox.Show("No se permiten números en el apartado de Nombre.");
+                txtNombre.Focus();
+                return;
+            }
+            if (txtApellidos.Text.Any(char.IsDigit))
+            {
+                MessageBox.Show("No se permiten números en el apartado de  Apellidos.");
+                txtApellidos.Focus();
+                return;
+            }
             if (txtDni.Text.Length != 8 || !txtDni.Text.All(char.IsDigit))
             {
                 MessageBox.Show("El DNI debe tener exactamente 8 dígitos.");
